@@ -75,4 +75,3 @@ theorem Poc.Amm.addLiq_removeLiq_le_deposit (p : Pool) (a0 a1 : Nat)
       have hcomm : p.shares * a1 = a1 * p.shares := Nat.mul_comm _ _
       rw [Nat.mul_add, Nat.add_mul]
       omega
-
